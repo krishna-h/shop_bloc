@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Same as AppTheme.brand in Dart, so native and Flutter splash match. -->
+    <color name="splash_brand">#5A4FCF</color>
+</resources>
